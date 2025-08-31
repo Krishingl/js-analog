@@ -1,0 +1,40 @@
+#clock{
+          position:relative;
+          height: 500px;
+          width: 500px;
+           
+          background-image: url("clock.jpg");
+          background-repeat: no-repeat;
+          background-position: center;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        
+}    
+
+#hour
+{  
+    position:absolute;
+     height: 200px;
+
+    margin-right: 5px;
+
+}
+
+#minute{
+        position:absolute;
+       height: 270px;
+
+    margin-right: 5px;
+}
+
+#second{
+        position:absolute;
+       height: 390px;
+       width:100px;
+
+    margin-right: 5px;
+    
+}
+
+
